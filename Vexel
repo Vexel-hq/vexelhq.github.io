@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEXEL HQ | Sovereign Standards</title>
+    <style>
+        body { background: #0a0a0a; color: #f4f4f4; font-family: 'Times New Roman', serif; margin: 0; display: flex; align-items: center; justify-content: center; height: 100vh; overflow: hidden; }
+        .hq-container { text-align: center; border-left: 2px solid #333; padding: 20px 40px; }
+        p.tag { font-family: sans-serif; font-size: 0.7rem; letter-spacing: 5px; color: #666; text-transform: uppercase; margin-bottom: 10px; }
+        h1 { font-size: 3.5rem; letter-spacing: 8px; margin: 0; font-weight: 400; color: #fff; }
+        .line { height: 1px; width: 50px; background: #fff; margin: 20px auto; }
+        .cta { font-family: sans-serif; font-size: 0.8rem; letter-spacing: 2px; color: #fff; text-decoration: none; border: 1px solid #444; padding: 12px 30px; transition: 0.4s; }
+        .cta:hover { background: #fff; color: #000; border-color: #fff; }
+    </style>
+</head>
+<body>
+    <div class="hq-container">
+        <p class="tag">System / Influence / 2026</p>
+        <h1>VEXEL HQ</h1>
+        <div class="line"></div>
+        <p style="font-family: sans-serif; color: #999; margin-bottom: 30px;">THE SOVEREIGN STANDARD.</p>
+        <a href="mailto:vexelhq@proton.me" class="cta">ENTER HQ</a>
+    </div>
+</body>
+</html>
